@@ -1,2 +1,7 @@
-# demo-odontologia-kb
-Demo web para Odontología KB — diseñada por eterlab.
+# Odontología KB
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
